@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Word & Character Counter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h2>Word & Character Counter</h2>
+        <p class="subtitle">Type or paste your text below to see real-time statistics.</p>
+
+        <textarea id="text-input" placeholder="Start typing your text here..."></textarea>
+
+        <div class="stats-container">
+            <div class="stat-box">
+                <span class="stat-number" id="word-count">0</span>
+                <span class="stat-label">Words</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-number" id="char-count">0</span>
+                <span class="stat-label">Characters (with spaces)</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-number" id="char-no-space-count">0</span>
+                <span class="stat-label">Characters (no spaces)</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
